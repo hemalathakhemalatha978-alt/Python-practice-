@@ -1,94 +1,41 @@
-Python Practice 🐍
+Python Practice Programs 🐍
 
-Welcome to my Python Practice repository!
+This repository contains my Python practice programs. I am learning Python programming step by step to improve my coding and problem-solving skills.
 
-I am an Electronics and Communication Engineering student learning Python programming and improving my coding and problem-solving skills.
+Programs List
 
-Programs
+No.	Program Name	File
+01	Input and Output	01_input_output.py
+02	Even or Odd	02_even_odd.py
+03	Largest of Two Numbers	03_largest_number.py
+04	Factorial	04_factorial.py
+05	Multiplication Table	05_multiplication_table.py
+06	Prime Number	06_prime_number.py
+07	Fibonacci Series	07_fibonacci_series.py
+08	Reverse a Number	08_reverse_number.py
+09	Palindrome Number	09_palindrome_number.py
+10	Sum of Digits	10_sum_of_digits.py
+11	Count Digits	11_count_digits.py
+12	Sum of Natural Numbers	12_sum_natural_numbers.py
+13	Positive, Negative or Zero	13_positive_negative_zero.py
+14	Largest of Three Numbers	14_largest_of_three_numbers.py
+15	Leap Year	15_leap_year.py
+16	Vowel or Consonant	16_vowel_or_consonant.py
+17	Sum of Even Numbers	17_sum_of_even_numbers.py
+18	Sum of Odd Numbers	18_sum_of_odd_numbers.py
+19	Count Even and Odd Numbers	19_count_even_odd.py
+20	Largest Element in a List	20_largest_element_in_list.py
 
-1. Input and Output
+Concepts Practiced
 
-File: 01_input_output.py
-
-* Gets the user’s name and age.
-* Displays the entered details.
-* Concepts: input(), print(), variables and type conversion.
-
-2. Even or Odd Number
-
-File: 02_even_odd.py
-
-* Checks whether a number is even or odd.
-* Concepts: if-else and modulus operator.
-
-3. Largest of Two Numbers
-
-File: 03_largest_number.py
-
-* Finds the largest of two numbers.
-* Concepts: if-elif-else and comparison operators.
-
-4. Factorial of a Number
-
-File: 04_factorial.py
-
-* Calculates the factorial of a number.
-* Concepts: for loop and range().
-
-5. Multiplication Table
-
-File: 05_multiplication_table.py
-
-* Prints the multiplication table.
-* Concepts: for loop and arithmetic operators.
-
-6. Prime Number Check
-
-File: 06_prime_number.py
-
-* Checks whether a number is prime.
-* Concepts: loops, conditions and break.
-
-7. Fibonacci Series
-
-File: 07_fibonacci_series.py
-
-* Generates the Fibonacci series.
-* Concepts: loops and variable updating.
-
-8. Reverse a Number
-
-File: 08_reverse_number.py
-
-* Reverses the digits of a number.
-* Concepts: while loop, modulus and floor division.
-
-9. Palindrome Number
-
-File: 09_palindrome_number.py
-
-* Checks whether a number is a palindrome.
-* Concepts: while loop and comparison.
-
-10. Sum of Digits
-
-File: 10_sum_of_digits.py
-
-* Calculates the sum of all digits in a number.
-* Concepts: while loop, modulus and floor division.
-
-Skills Practiced
-
-* Python Basics
 * Input and Output
-* Variables and Data Types
 * Conditional Statements
 * For and While Loops
-* Arithmetic Operators
-* Problem Solving
+* Mathematical Operations
+* Number Programs
+* Lists
+* Basic Problem Solving
 
-Learning Goal
+Goal
 
-To improve Python programming and problem-solving skills for coding assessments and technical placements.
-
-Learning in progress! 🚀
+To improve my Python programming skills through regular practice and build a strong foundation in programming.
